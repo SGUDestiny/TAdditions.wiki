@@ -7,5 +7,5 @@ P.S. - This is obviously reference to Jetstream Sam from Metal Gear Rising: Reve
 ![](https://media.discordapp.net/attachments/1062054806635683840/1066374272651624448/image.png?width=55&height=559)
 
 Stats:<br>
-> 10 DMG
+> 10 DMG<br>
 > 0.3 Attack Speed
