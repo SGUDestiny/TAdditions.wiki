@@ -27,5 +27,7 @@ Lorem Ispum
 Lorem Ispum
 
 # Machinery
+Lorem Ispum
 
 ### Food Cube Machine
+Lorem Ispum
