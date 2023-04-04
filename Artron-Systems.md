@@ -1,3 +1,24 @@
-### Artron Systems
+This page is dedicated to everything about Artron that Temporal Additions adds
 
-W.I.P.
+# Artron Capacitors
+Lorem Ispum
+
+### Artron Capacitor (Ultra)
+Lorem Ispum
+
+### Artron Capacitor (Speed)
+Lorem Ispum
+
+### Artron Capacitor (Temporal)
+Lorem Ispum
+
+# Artron Batteries
+
+### Artron Battery (Ultra)
+Lorem Ispum
+
+### Artron Battery (Speed)
+Lorem Ispum
+
+### Artron Battery (Temporal)
+Lorem Ispum
