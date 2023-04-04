@@ -8,4 +8,5 @@ P.S. - This is obviously reference to Jetstream Sam from Metal Gear Rising: Reve
 
 Stats:<br>
 > 10 DMG<br>
-> 0.3 Attack Speed
+> 0.3 Attack Speed<br>
+> Unbreakable
