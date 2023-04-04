@@ -1,5 +1,5 @@
 <p>Artifacts are special items in the mod that require some hard effort to get, most likely a reference to something<br>
-As of right now, there are only one Artifact:</p>
+As of right now, there is only one Artifact:</p>
 
 # Murasama
 <p>A VT7 High-Frequency sword of crimson color. One must sacrifice lots of effort and time to get one of these, but it is worth it<br>
