@@ -3,7 +3,7 @@ All new Flight Events added by the mod are listed below
 ### Time Storm
 Lorem Ispum
 
-## Alternating Time Winds
+### Alternating Time Winds
 Lorem Ispum
 
 ### Vector Calculation Error
