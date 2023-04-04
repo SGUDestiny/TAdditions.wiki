@@ -7,4 +7,4 @@ TARDIS likes tamed pets being around its console, increases the mood
 Oppositely, TARDIS hates pets being near its console, drains mood
 
 # Hydrophobic
-TARDIS with this trait dislike being submerged in water. While so, the mood slowly lowers
+TARDIS with this trait dislikes being submerged in water. While so, the mood slowly lowers
