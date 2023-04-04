@@ -1,6 +1,9 @@
 This page is dedicated to everything about Artron that Temporal Additions adds
 
-# Artron Capacitors
+# Artron Storage
+Lorem Ispum
+
+## Artron Capacitors
 Lorem Ispum
 
 ### Artron Capacitor (Ultra)
@@ -12,7 +15,7 @@ Lorem Ispum
 ### Artron Capacitor (Temporal)
 Lorem Ispum
 
-# Artron Batteries
+## Artron Batteries
 
 ### Artron Battery (Ultra)
 Lorem Ispum
@@ -22,3 +25,7 @@ Lorem Ispum
 
 ### Artron Battery (Temporal)
 Lorem Ispum
+
+# Machinery
+
+### Food Cube Machine
