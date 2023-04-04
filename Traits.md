@@ -1,10 +1,10 @@
 This page is dedicated to new TARDIS traits added by the mod, which you can find below<br>
 
 # Pet Lover
-Lorem Ispum
+TARDIS likes tamed pets being around its console, increases the mood
 
 # Pet Hater
-Lorem Ispum
+Oppositely, TARDIS hates pets being near its console, drains mood
 
 # Hydrophobic
-Lorem Ispum
+TARDIS with this trait dislike being submerged in water. While so, the mood slowly lowers
