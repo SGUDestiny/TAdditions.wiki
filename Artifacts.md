@@ -4,7 +4,7 @@ As of right now, there are only one Artifact:<p/>
 # Murasama
 <p>A VT7 High-Frequency sword of crimson color. One must sacrifice lots of effort and time to get one of these, but it is worth it<br>
 P.S. - This is obviously reference to Jetstream Sam from Metal Gear Rising: Revengeance and his iconic sword<p/>
-![Murasama](https://cdn.discordapp.com/attachments/1062054806635683840/1066374272651624448/image.png?raw=true)
+<img src="https://cdn.discordapp.com/attachments/1062054806635683840/1066374272651624448/image.png" width="1000"/>
 
 Stats:<br>
 > 10 DMG<br>
