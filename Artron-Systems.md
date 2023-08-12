@@ -27,7 +27,7 @@ Lorem Ispum
 Lorem Ispum
 
 # Machinery
-Lorem Ispum
+*Currently*, the mod adds only two pieces of machinery.
 
 ### Food Cube Machine
 Lorem Ispum
