@@ -25,12 +25,3 @@ Lorem Ispum
 
 ### Artron Battery (Temporal)
 Lorem Ispum
-
-# Machinery
-*Currently*, the mod adds only two pieces of machinery.
-
-### Food Cube Machine
-Lorem Ispum
-
-### Advanced Quantiscope
-Lorem Ispum
