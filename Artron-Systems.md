@@ -1,4 +1,4 @@
-This page is dedicated to everything about Artron that Temporal Additions adds
+Artron Energy - A mysterious form of potent energy, behaving like ambience radiation, mostly located within the Time Vortex itself.
 
 # Artron Storage
 Lorem Ispum
