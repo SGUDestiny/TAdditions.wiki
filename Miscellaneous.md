@@ -13,5 +13,5 @@ The mod also adds compatibility between Create and New TARDIS Mod. Now you can m
 ### Lifted TARDIS trait upper limit
 TA adds one more trait slot for your Timeship to have. With the mod, your TARDIS can have up to 4 different traits instead of 3.
 
-### Leaky Capactiro repairment
+### Leaky Capactior repairment
 You can repair Leaky Capacitors. That costs less resources than crafting a brand new one, so consider it!
