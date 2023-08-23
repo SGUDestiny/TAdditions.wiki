@@ -8,7 +8,7 @@ To break free, you have to press these controls:
 > Increment Modifier<br>
 > Throttle
 
-If successful, your travel time will be boosted significantly, instantly delivering you to your target in most cases.
+If successful, your travel time will be boosted significantly, instantly delivering you to your target in every and all cases.
 <p>On other hand, if failed - Your Timeship will perform an emergency landing.
 
 ### Alternating Time Winds
@@ -21,7 +21,7 @@ To safely pass, you have to press these controls:
 Event brings no exceptional rewards or consequences.
 
 ### Vector Calculation Error
-The most common event out of all three, and also the most easiest one.
+The most common event out of all three, and also the easiest one.
 
 
 To calibrate your vector manually, you have to press these controls:
