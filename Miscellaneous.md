@@ -6,3 +6,6 @@ An advanced version of Stattenheim Remote that can be configured to work in any 
 
 ### Stattenheim Remote crafting recipe
 Temporal Additions add a crafting recipe to the Stattenheim Remote (Which is configurable), you can thank us later.
+
+### Create compatibility
+The mod also adds compatibility between Create and New TARDIS Mod. Now you can make mercury and circuit paste with Create machinery!
