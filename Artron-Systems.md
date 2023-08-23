@@ -31,12 +31,31 @@ Stats:<br>
 > Recharge Multiplier: 7.0<br>
 
 ## Artron Batteries
+There are three types of Artron Batteries, which are counterparts of the capacitors.
 
 ### Artron Battery (Ultra)
-Lorem Ispum
+<img src="https://cdn.discordapp.com/attachments/708637605671075895/1143984366918324305/image.png" width="150"/>
+<p>Offers four times the capacity at the cost of charge and discharge rates.
+
+Stats:<br>
+> Max Capacity: 6000.0 AU<br>
+> Discharge Multiplier: 0.4<br>
+> Charge Multiplier: 3.5
 
 ### Artron Battery (Speed)
-Lorem Ispum
+<img src="https://cdn.discordapp.com/attachments/708637605671075895/1143984322605482116/image.png" width="150"/>
+<p>Holds less Artron, but is much faster to charge, and has lower discharge rate.
+
+Stats:<br>
+> Max Capacity: 750.0 AU<br>
+> Discharge Multiplier: 0.1<br>
+> Charge Multiplier: 6.0
 
 ### Artron Battery (Temporal)
-Lorem Ispum
+<img src="https://cdn.discordapp.com/attachments/708637605671075895/1143984413034696895/image.png" width="150"/>
+<p>Excels at everything a battery can - Has huge capacity, high charge and low discharge rates.
+
+Stats:<br>
+> Max Capacity: 11000.0 AU<br>
+> Discharge Multiplier: 0.17<br>
+> Charge Multiplier: 7.5
