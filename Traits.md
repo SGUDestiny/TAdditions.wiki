@@ -7,4 +7,4 @@ Some TARDIS take a liking to your pets just as much as you do. Their presence in
 But some TARDIS don't like pets instead, well, a shame. Passive descrease of mood if a pet is present in console room.
 
 ### Hydrophobic
-Be it a trauma or something else entirely, some TARDIS happen to be afraid, or perhaps just dislike being in the water. Well, let's be honest, nobody like to get soaked everywhere. If in water, passively descreases the mood of the Timeship.
+Be it a trauma or something else entirely, some TARDIS happen to be afraid, or perhaps just dislike being in the water. Well, let's be honest, nobody would like to get soaked everywhere. If in water, passively descreases the mood of the Timeship.
