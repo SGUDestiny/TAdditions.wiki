@@ -7,7 +7,7 @@ Temporal Addition adds several new means of storing Artron energy, these are thr
 Three Artron Capacitors added by the mod are Speed, Ultra and Temporal capacitors, their exact parameters and descriptions you can see further below.
 
 ### Artron Capacitor (Ultra)
-<img src="https://cdn.discordapp.com/attachments/708637605671075895/1143980619982983259/image.png" width="250"/>
+<img src="https://cdn.discordapp.com/attachments/708637605671075895/1143980662668402719/image.png" width="250"/>
 <p>It is made of 4 High Artron Capacitors and can hold a serious amount of Artron inside of itself, in return of refueling rate. To summ up - It means it can hold 4 times more Artron than High capacitor, but has a lower refueling factor.
 
 Stats:<br>
@@ -15,7 +15,7 @@ Stats:<br>
 > Recharge Multiplier: 0.5<br>
 
 ### Artron Capacitor (Speed)
-<img src="https://cdn.discordapp.com/attachments/708637605671075895/1143980662668402719/image.png" width="250"/>
+<img src="https://cdn.discordapp.com/attachments/708637605671075895/1143980619982983259/image.png" width="250"/>
 <p>This capacitor is the polar opposite of Ultra capacitor, it holds less Artron but offers a faster refueling, perfect for those who travel often and on short-mid distances. (But rememer, nobody restricts you from mixing one with another.)
 
 Stats:<br>
