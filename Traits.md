@@ -1,4 +1,4 @@
-This page is dedicated to new TARDIS traits added by the mod, which you can find below<br>
+This page is dedicated to new TARDIS traits added by the mod, which you can find just below.<br>
 
 ### Pet Lover
 Some TARDIS take a liking to your pets just as much as you do. Their presence in the console room passively brighten Timeship's mood.
