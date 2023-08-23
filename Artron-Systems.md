@@ -8,7 +8,7 @@ Three Artron Capacitors added by the mod are Speed, Ultra and Temporal capacitor
 
 ### Artron Capacitor (Ultra)
 <img src="https://cdn.discordapp.com/attachments/708637605671075895/1143980662668402719/image.png" width="250"/>
-<p>It is made of 4 High Artron Capacitors and can hold a serious amount of Artron inside of itself, in return of refueling rate. To summ up - It means it can hold 4 times more Artron than High capacitor, but has a lower refueling factor.
+<p>It is made of 4 High Artron Capacitors and can hold a serious amount of Artron inside of itself, in return of worse refueling rate. To summ up - It means it can hold 4 times more Artron than High capacitor, but has a lower refueling factor.
 
 Stats:<br>
 > Total Capacity: 1024.0 AU<br>
