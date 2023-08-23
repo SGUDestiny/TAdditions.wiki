@@ -9,3 +9,6 @@ Temporal Additions add a crafting recipe to the Stattenheim Remote (Which is con
 
 ### Create compatibility
 The mod also adds compatibility between Create and New TARDIS Mod. Now you can make mercury and circuit paste with Create machinery!
+
+### Lifted TARDIS trait upper limit
+TA adds one more trait slot for your Timeship to have. With the mod, your TARDIS can have up to 4 different traits instead of 3.
