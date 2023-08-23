@@ -1,7 +1,7 @@
 Artron Energy - A mysterious form of potent energy, behaving like ambience radiation, mostly located within the Time Vortex itself.
 
 # Artron Storage
-Temporal Addition adds severl new means of storing Artron energy, these are three capacitors, and batteries.
+Temporal Addition adds several new means of storing Artron energy, these are three capacitors, and batteries.
 
 ## Artron Capacitors
 Three Artron Capacitors added by the mod are Speed, Ultra and Temporal capacitors, their exact parameters and descriptions you can see further below.
