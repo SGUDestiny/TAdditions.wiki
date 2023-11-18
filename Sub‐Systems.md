@@ -5,11 +5,11 @@ All the new Sub-Systems added by the mod!
 <p>Overcharged Sub-Systems are an advanced version of your usual sub-systems. They come at a big price, but have much more durability, and even more functionality planned in the future!
 
 <p><i>Durability:<i/>
-<p> > Demat Circuit: 5000
-<p> > Fluid Link: 1250
-<p> > Chameleon Circuit: 1250
-<p> > Interstitial Antenna: 1250
-<p> > Temporal Grace: 1250
-<p> > Shield Generator: 1250
-<p> > Stabilizers: 1250
-<p> > Nav-Com: 1250
+> Demat Circuit: 5000
+> Fluid Link: 1250
+> Chameleon Circuit: 1250
+> Interstitial Antenna: 1250
+> Temporal Grace: 1250
+> Shield Generator: 1250
+> Stabilizers: 1250
+> Nav-Com: 1250
