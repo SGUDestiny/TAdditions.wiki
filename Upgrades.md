@@ -15,4 +15,4 @@ This upgrade protects the player in a small 16-block radius near TARDIS' exterio
 A second tier of Electrolytic Converters, provides a twice as much of coverage area, which is exactly 32 blocks from the exterior shell.
 
 ### Frame Stabilizer
-<i>"Spoilers!"</i>
+Frame Stabilizer allows Timeship safe travel across the barren wasteland the Verge is, without any risk of "unforseen consequences".
