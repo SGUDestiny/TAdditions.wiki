@@ -3,7 +3,8 @@ Uncategorized items/features added by the Temporal Additions mod
 ### Olim Remote
 <img src="https://cdn.discordapp.com/attachments/708637605671075895/1144017243785670696/olim.gif" width="350"/>
 <p>An advanced version of Stattenheim Remote that can be configured to work in any and all dimensions not caring about hardcoded restrictions. (With one exception. If called to TARDIS Interior, the called TARDIS will only be able to land within a 60 block radius around console to prevent so-called "Console Annihilation" bug from occuring. If called closer, the transition will be cancelled.)
-<p>Upon use, it takes only 6 ticks (0.3 of a second) for the TARDIS to reach your destination. Quite fast, eh?
+<p>Upon use, if charged, it takes only 6 ticks (0.3 of a second) for the TARDIS to reach your destination. Quite fast, eh?
+<p>If the remote is not charged however, it will act like it's previous version.
 
 ### Stattenheim Remote crafting recipe
 <img src="https://cdn.discordapp.com/attachments/927582814042488913/1175492989477474415/image.png" width="350"/>
