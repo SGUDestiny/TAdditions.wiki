@@ -8,7 +8,7 @@ To break free, you have to press these controls:
 > Increment Modifier<br>
 > Throttle
 
-If successful, your travel time will be boosted significantly, instantly delivering you to your target in every and all cases.
+If successful, your travel time will be boosted, instantly delivering you to your target in every and all cases.
 <p>On other hand, if failed - Your Timeship will perform an emergency landing.
 
 ### Alternating Time Winds
