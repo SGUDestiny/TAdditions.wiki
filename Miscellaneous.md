@@ -6,13 +6,25 @@ Uncategorized items/features added by the Temporal Additions mod
 <p>Upon use, it takes only 6 ticks (0.3 of a second) for the TARDIS to reach your destination. Quite fast, eh?
 
 ### Stattenheim Remote crafting recipe
-Temporal Additions adds a crafting recipe to the Stattenheim Remote (Which is configurable), you can thank us later.
+<img src="https://cdn.discordapp.com/attachments/927582814042488913/1175492989477474415/image.png" width="350"/>
+<p>Temporal Additions adds a crafting recipe to the Stattenheim Remote (Which is configurable), you can thank us later.
 
 ### Create compatibility
-The mod also adds compatibility between Create and New TARDIS Mod. Now you can make mercury and circuit paste with Create machinery!
+<img src="https://cdn.discordapp.com/attachments/927582814042488913/1175493238468120627/image.png" width="350"/>
+<p>The mod also adds compatibility between Create and New TARDIS Mod. Now you can make mercury and circuit paste with Create machinery!
 
 ### Lifted TARDIS trait upper limit
-TA adds one more trait slot for your Timeship to have. With the mod, your TARDIS can have up to 4 different traits instead of 3.
+<img src="https://cdn.discordapp.com/attachments/927582814042488913/1175492832493064323/image.png" width="420"/>
+<p>TA adds one more trait slot for your Timeship to have. With the mod, your TARDIS can have up to 4 different traits instead of 3.
 
 ### Leaky Capactior repairment
-You can repair Leaky Capacitors. That costs less resources than crafting a brand new one, so consider it!
+<img src="https://cdn.discordapp.com/attachments/927582814042488913/1175492942782271538/image.png" width="350"/>
+<p>You can repair Leaky Capacitors. That costs less resources than crafting a brand new one, so consider it!
+
+### Decorative Control Panel
+<img src="https://cdn.discordapp.com/attachments/927582814042488913/1175492454531735673/control_panel.gif" width="450"/>
+<p>This block can be found in ZPF containment facilites and does not have any other way to obtain it. Serves purely decorative purpose.
+
+### Katana Stand
+<img src="https://cdn.discordapp.com/attachments/927582814042488913/1175492155679191081/image.png" width="350"/>
+<p>Appears in Murasama Shrines within The Remnants structure. Is a functional block, that means you can put your Murasama on there for display. Keeps the enchants too!
