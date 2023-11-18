@@ -13,5 +13,19 @@ _"It is unknown what this place truly is. Sanctuary? Hell? Universe's fate? One 
 <p>Notable Verge structures are The Ruins and The Remnants.
 
 #### The Runis
+Ruins resemble a small underground structure covered in ash. Upon inspection one might notice a ladder down, and after climbing down inside, a chest can be found. It contains some valuable loot for compensating for these "unforseen consequences".
 
 #### The Remnants
+The Remnants... A strange structure that can be found similarly to The Ruins, underground, with only it's entrance frame sticking out above the ashy dunes. It resembles an underground facility of some kind, purpose of which is long lost to time. Be prepared to face many mobs on your way to four chambers located within the dungeon.
+<p>List of the chambers that might generate:
+<p>- TARDIS Shell Room
+<p>This room contains a TARDIS Shell inside of a tube. If one clicks on the shell holding a sonic screwdriver, a special kind of schematic will be uploaded onto it.
+
+<p>- Zero Point Field Containment Facility
+<p>This room houses two ZPF chambers, one of which is broken. Upon breaking the one still active, a piece of Exotic Matter will drop. Be quick to put it inside of a Solenoid Container or it will disappear at any moment!
+
+<p>- Storage Room
+<p>Storage room has a single chest in the middle. The loot can be pretty valuable depending on how lucky you are, but you will get one of three music discs with 100% chance.
+
+<p>- Murasama Shrine
+<p>The main room of this facility. Murasama Shrine. It is heavily guarded by a sturdy door, a transduction barrier and a layer of bedrock surrounding it. To unlock the door, one must craft an Impulse Key and use it on the central block. After that, the door becomes operable once more, allowing access to a lone Murasama resigning on a sword stand in the center of the room.
