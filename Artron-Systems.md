@@ -30,6 +30,13 @@ Stats:<br>
 > Total Capacity: 2048.0 AU<br>
 > Recharge Multiplier: 7.0<br>
 
+### Artron Capacitor (Creative)
+<p>Creative capacitor with infinite charge. Simple as that, eh?
+
+Stats:<br>
+> Total Capacity: Inf AU<br>
+> Recharge Multiplier: Inf<br>
+
 ## Artron Batteries
 There are three types of Artron Batteries, which are counterparts of the capacitors.
 
