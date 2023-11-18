@@ -31,6 +31,7 @@ Stats:<br>
 > Recharge Multiplier: 7.0<br>
 
 ### Artron Capacitor (Creative)
+<img src="https://cdn.discordapp.com/attachments/927582814042488913/1175482004469456987/image.png" width="250"/>
 <p>Creative capacitor with infinite charge. Simple as that, eh?
 
 Stats:<br>
