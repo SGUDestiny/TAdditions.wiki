@@ -6,6 +6,5 @@ Temporal Additions is a mod, that expands content of New TARDIS Mod by adding ne
 In the future, we plan on making the mod a little more independent, but it will remain centered around New TARDIS Mod.
 <br>
 <br>
-<br>
-*As the time goes, the release of Extraterrestrial Signals update comes closer and closer, so uh, I have to work on this wiki I guess*
+*WIKI UPDATED: EXTRERRESTRIAL SIGNALS CONTENT ADDED*
 
