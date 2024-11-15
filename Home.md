@@ -1,10 +1,8 @@
-**<p><b>Greetings from Temporal Additions team and welcome to the Wiki!</b><br>**
+**<p><b>Greetings from Temporal Developments team and welcome to the Wiki!</b><br>**
 
-Temporal Additions is a mod, that expands content of New TARDIS Mod by adding new TARDIS traits, decorative blocks, machines, dimensions and etc.<br>
-<i>All of which is listed here on the wiki</i></p>
+Dr.STONE - Medusa is a mod, that adds The Medusa from anime&manga Dr.STONE, trying to be as accurate as possible while still somewhat fitting in with the game<br>
 
-In the future, we plan on making the mod a little more independent, but it will remain centered around New TARDIS Mod.
-<br>
-<br>
-*WIKI UPDATED: EXTRATERRESTRIAL SIGNALS CONTENT ADDED*
+The mod is being developed based on the Manga, which is already finished, so there won't be any waiting to find out what more it can do!
+
+The Mod is still in it's early stages, so very little features are actually in.
 
