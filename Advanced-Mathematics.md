@@ -11,6 +11,8 @@ This is much faster, but for some it's not fast enough, so let's get more compli
 
 The reason for it being more complicated is caused by the fact that first, the boost from the component type is applied, then the enchantment, for each component, so we get the first component's 0.125, add it to our multiplicator of 1, then multiply that by the multiplicative bonus of the enchantment, 1.25, and repeat until we are finished with all our components. Doing all that math should give us the total multiplicator for flight speed of 11.25, giving us 2250 blocks per second max speed.
 
+And let's not forget the TimeStorm flight event, which multiplies our speed by 4! Giving us 45 speed multiplicator!!!
+
 # Capacity
 
 Normally, with all 10 Temporal Capacitors you can get 20480 AU of storage, but let's enchant our Capacitors to the max!
